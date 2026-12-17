@@ -4,8 +4,26 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="Week 4">
+    <list default="true" id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="Update + Week 5">
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/Heap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/MaxHeap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/MinHeap.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/PriorityNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Helper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Searches.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/InsertionSortSurvey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/SelectionSortSurvey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/BinarySearch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/MergeSortSurvey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/QuickSortSurvey.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Helper.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Searches.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Sorts.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/Week4/InsertionSortSurvey.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/Week4/SelectionSortSurvey.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/Sorts.java" beforeDir="false" afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Sorts.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/DSA HW/Week4/Sorts.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -21,6 +39,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="MIXED" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -45,33 +64,48 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.BalancedBrackets.executor&quot;: &quot;Run&quot;,
-    &quot;Application.EqualStacks.executor&quot;: &quot;Run&quot;,
-    &quot;Application.QuickFindUF.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Sorts.executor&quot;: &quot;Run&quot;,
-    &quot;Application.balancedBrackets.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.BST.executor": "Run",
+    "Application.BalancedBrackets.executor": "Run",
+    "Application.BinarySearch.executor": "Run",
+    "Application.DijkstraAlg.executor": "Run",
+    "Application.EqualStacks.executor": "Run",
+    "Application.Helper.executor": "Run",
+    "Application.MergeSortSurvey.executor": "Run",
+    "Application.QuickFindUF.executor": "Run",
+    "Application.QuickSortSurvey.executor": "Run",
+    "Application.SelectionSortSurvey.executor": "Run",
+    "Application.Sorts.executor": "Run",
+    "Application.balancedBrackets.executor": "Run",
+    "Application.jesseAndCookies.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="DataStructures" />
+      <recent name="Week5" />
+    </key>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="" />
@@ -128,7 +162,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794818331682</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Week 4">
+      <option name="closed" value="true" />
+      <created>1794828117469</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1794828117469</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -150,6 +192,17 @@
     <MESSAGE value="Week1" />
     <MESSAGE value="Name change" />
     <MESSAGE value="Week 4" />
-    <option name="LAST_COMMIT_MESSAGE" value="Week 4" />
+    <MESSAGE value="Update + Week 5" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update + Week 5" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.ArrayIndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
