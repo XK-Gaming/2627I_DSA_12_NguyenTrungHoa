@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="Update + Week 5-10">
+      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week11/Pairs.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week11/MssingNumbers.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -46,43 +48,43 @@
   <component name="ProjectViewState">
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.BST.executor": "Run",
-    "Application.BalancedBrackets.executor": "Run",
-    "Application.BinarySearch.executor": "Run",
-    "Application.DijkstraAlg.executor": "Run",
-    "Application.DjikstraTest.executor": "Run",
-    "Application.EqualStacks.executor": "Run",
-    "Application.Helper.executor": "Run",
-    "Application.MergeSortSurvey.executor": "Run",
-    "Application.QuickFindUF.executor": "Run",
-    "Application.QuickSortSurvey.executor": "Run",
-    "Application.SelectionSortSurvey.executor": "Run",
-    "Application.Sorts.executor": "Run",
-    "Application.balancedBrackets.executor": "Run",
-    "Application.jesseAndCookies.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.BST.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BalancedBrackets.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BinarySearch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DijkstraAlg.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DjikstraTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EqualStacks.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Helper.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MergeSortSurvey.executor&quot;: &quot;Run&quot;,
+    &quot;Application.QuickFindUF.executor&quot;: &quot;Run&quot;,
+    &quot;Application.QuickSortSurvey.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SelectionSortSurvey.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Sorts.executor&quot;: &quot;Run&quot;,
+    &quot;Application.balancedBrackets.executor&quot;: &quot;Run&quot;,
+    &quot;Application.jesseAndCookies.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="DataStructures" />
