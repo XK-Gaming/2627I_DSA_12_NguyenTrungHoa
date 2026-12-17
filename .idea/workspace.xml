@@ -4,26 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="Update + Week 5">
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/Heap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/MaxHeap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/MinHeap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/DataStructures/PriorityNode.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Helper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Searches.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/InsertionSortSurvey.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/SelectionSortSurvey.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/BinarySearch.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/MergeSortSurvey.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week56/QuickSortSurvey.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Helper.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Searches.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/UsedAlgorithm/Sorts.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/Week4/InsertionSortSurvey.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/DSA HW/Week4/SelectionSortSurvey.class" afterDir="false" />
+    <list default="true" id="6f751f0f-c4c5-4513-8828-713e6e6b8d77" name="Changes" comment="Update + Week 5-10">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/Week4/Sorts.java" beforeDir="false" afterPath="$PROJECT_DIR$/Algorithm/edu/princeton/cs/algs4/UsedAlgorithm/Sorts.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DSA HW/Week4/Sorts.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,6 +52,7 @@
     "Application.BalancedBrackets.executor": "Run",
     "Application.BinarySearch.executor": "Run",
     "Application.DijkstraAlg.executor": "Run",
+    "Application.DjikstraTest.executor": "Run",
     "Application.EqualStacks.executor": "Run",
     "Application.Helper.executor": "Run",
     "Application.MergeSortSurvey.executor": "Run",
@@ -170,7 +153,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794828117469</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Update + Week 5-10">
+      <option name="closed" value="true" />
+      <created>1797472127969</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1797472127970</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -193,7 +184,9 @@
     <MESSAGE value="Name change" />
     <MESSAGE value="Week 4" />
     <MESSAGE value="Update + Week 5" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update + Week 5" />
+    <MESSAGE value="Update + Week 5-9" />
+    <MESSAGE value="Update + Week 5-10" />
+    <option name="LAST_COMMIT_MESSAGE" value="Update + Week 5-10" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
